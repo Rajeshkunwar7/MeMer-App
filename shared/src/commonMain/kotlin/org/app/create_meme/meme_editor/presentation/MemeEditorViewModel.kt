@@ -178,7 +178,7 @@ class MemeEditorViewModel(
 
         val memeText = MemeText(
             id = newId,
-            text = "HARI",
+            text = "TAP TO EDIT",
             offsetRatioX = 0.25f,
             offsetRatioY = 0.25f,
         )

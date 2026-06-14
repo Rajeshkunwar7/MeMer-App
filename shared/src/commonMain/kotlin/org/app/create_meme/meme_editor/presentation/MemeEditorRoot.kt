@@ -127,7 +127,6 @@ fun MemeEditorScreen(
         ) {
             val windowSize = currentWindowSize()
             Box {
-                // Same layout rules for drawable, gallery, camera, and URL backgrounds.
                 MemeBackgroundImage(
                     imageSource = memeTemplate.imageSource,
                     modifier = Modifier.then(

@@ -5,8 +5,8 @@
     <string name="create_your_funny_meme">Create Funny Meme</string>
     <string name="available_memes">Available Memes</string>
     <string name="view_all">View All</string>
-    <string name="pick_from_gallery">Choose image\nCreate Meme</string>
-    <string name="take_from_camera">Click photo\nCreate Meme</string>
+    <string name="pick_from_gallery">Open Gallery</string>
+    <string name="take_from_camera">Open Camera</string>
     <string name="meme_empty_list">Tap + button to create your first meme</string>
     <string name="add_text">Add text</string>
     <string name="save_meme">Save meme</string>
